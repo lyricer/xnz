@@ -1,0 +1,29 @@
+---
+import "../styles/global.css";
+import { siteData } from "../data/site-data";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = `${siteData.title} | Unofficial Website`,
+  description = "贪玩歌姬小宁子非官方粉丝网站，目前仍在建设中。"
+} = Astro.props as Props;
+---
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <!-- 站点图标与页面 logo 共用同一份数据，后续替换 logo 目录即可同步更新。 -->
+    <link rel="icon" href={siteData.logo.image} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

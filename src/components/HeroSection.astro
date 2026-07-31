@@ -1,0 +1,20 @@
+---
+import { siteData } from "../data/site-data";
+---
+
+<section class="hero-section" aria-label="網站主視覺">
+  <div class="hero-banner-wrap">
+    <img class="hero-banner" src={siteData.hero.image} alt={siteData.hero.alt} loading="eager" decoding="async" />
+  </div>
+
+  <div class="social-links" aria-label="相關外部連結">
+    {siteData.socialLinks.map((link, index) => (
+      <>
+        <a href={link.href} class="social-link" target={link.href === "#" ? undefined : "_blank"} rel={link.href === "#" ? undefined : "noopener noreferrer"}>
+          {link.label}
+        </a>
+        {index < siteData.socialLinks.length - 1 && <span class="social-separator" aria-hidden="true">|</span>}
+      </>
+    ))}
+  </div>
+</section>

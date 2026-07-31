@@ -1,0 +1,19 @@
+# 依赖目录：可通过 pnpm-lock.yaml 重新安装，不应提交到 Git。
+node_modules/
+
+# Astro 与构建工具生成的缓存、类型和静态输出。
+.astro/
+dist/
+
+# 本项目 postbuild 脚本生成的发布目录与压缩包。
+xnzxnz.com/
+xnzxnz.com.zip
+
+# 本地环境变量可能包含密钥；仅允许提交不含敏感值的示例文件。
+.env
+.env.*
+!.env.example
+
+# 操作系统和包管理器产生的临时文件。
+.DS_Store
+*.log

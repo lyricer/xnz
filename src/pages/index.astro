@@ -1,0 +1,20 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import HeroSection from "../components/HeroSection.astro";
+import SiteNotice from "../components/SiteNotice.astro";
+import IntroSection from "../components/IntroSection.astro";
+import GallerySection from "../components/GallerySection.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+---
+
+<BaseLayout>
+  <SiteHeader />
+  <main>
+    <HeroSection />
+    <SiteNotice />
+    <IntroSection />
+    <GallerySection />
+  </main>
+  <SiteFooter />
+</BaseLayout>

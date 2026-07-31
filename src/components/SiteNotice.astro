@@ -1,0 +1,17 @@
+---
+import { siteData } from "../data/site-data";
+
+const titleLines = siteData.notice.title.split("\n");
+---
+
+<section id="site-notice" class="notice-section" aria-labelledby="notice-title">
+  <h1 id="notice-title">
+    {titleLines.map((line, index) => (
+      <>
+        {index > 0 && <br />}
+        {line}
+      </>
+    ))}
+  </h1>
+  <p>{siteData.notice.subtitle}</p>
+</section>

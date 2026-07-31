@@ -1,0 +1,14 @@
+---
+import { siteData } from "../data/site-data";
+---
+
+<header class="site-header">
+  <a class="brand" href="/" aria-label="贪玩歌姬小宁子 首页">
+    <!-- logo 来源于 site-data 的安全读取结果：有真实图片用真实图片，没有就使用脚本生成的默认图。 -->
+    <img class="brand-logo" src={siteData.logo.image} alt={siteData.logo.alt} loading="eager" decoding="async" />
+    <span>{siteData.title}</span>
+  </a>
+  <nav class="site-nav" aria-label="網站導覽">
+    <a href="#site-notice">{siteData.navLabel}</a>
+  </nav>
+</header>

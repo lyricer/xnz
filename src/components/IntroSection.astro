@@ -1,0 +1,31 @@
+---
+import { siteData } from "../data/site-data";
+---
+
+<section class="intro-section" aria-labelledby="intro-title">
+  <div class="intro-inner">
+    <figure class="intro-image-card">
+      <img src={siteData.profileImage.image} alt={siteData.profileImage.alt} loading="lazy" decoding="async" />
+    </figure>
+
+    <article class="intro-copy">
+      <h2 id="intro-title">{siteData.intro.heading}</h2>
+      <p class="intro-name">{siteData.intro.name}</p>
+      {siteData.intro.paragraphs.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+      <section class="latest-updates" aria-labelledby="latest-updates-title">
+        <h3 id="latest-updates-title">近期公开动态</h3>
+        <ul>
+          {siteData.latestUpdates.map((item) => (
+            <li>
+              <strong>{item.title}</strong>
+              <span>{item.detail}</span>
+              <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">{item.sourceLabel}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </article>
+  </div>
+</section>

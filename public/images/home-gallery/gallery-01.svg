@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640" role="img" aria-labelledby="title desc">
+  <title id="title">Gallery 01</title>
+  <desc id="desc">Replace with photo</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8d8"/>
+      <stop offset="0.58" stop-color="#ffc84b" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#2678d8" stop-opacity="0.88"/>
+    </linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M0 53.5H54M53.5 0V54" stroke="#ffffff" stroke-opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="640" rx="18" fill="url(#bg)"/>
+  <rect width="480" height="640" rx="18" fill="url(#grid)"/>
+  <circle cx="394" cy="179" r="115" fill="#ffffff" opacity="0.18"/>
+  <circle cx="77" cy="486" r="86" fill="#ffffff" opacity="0.14"/>
+  <path d="M38 179h86M82 115v128" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+  <path d="M355 435c29-51 67-51 96 0" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.72"/>
+  <g font-family="'PingFang TC', 'Noto Sans TC', Arial, sans-serif" text-anchor="middle">
+    <text x="50%" y="47%" fill="#2f2a21" font-size="37" font-weight="900">Gallery 01</text>
+    <text x="50%" y="59%" fill="#2f2a21" opacity="0.82" font-size="16" font-weight="700">Replace with photo</text>
+  </g>
+</svg>

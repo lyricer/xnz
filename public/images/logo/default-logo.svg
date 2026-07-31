@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">XNZ</title>
+  <desc id="desc">Logo</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4f7"/>
+      <stop offset="0.58" stop-color="#f36a9d" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#1e56d8" stop-opacity="0.88"/>
+    </linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M0 53.5H54M53.5 0V54" stroke="#ffffff" stroke-opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="128" height="128" rx="0" fill="url(#bg)"/>
+  <rect width="128" height="128" rx="0" fill="url(#grid)"/>
+  <circle cx="105" cy="36" r="31" fill="#ffffff" opacity="0.18"/>
+  <circle cx="20" cy="97" r="23" fill="#ffffff" opacity="0.14"/>
+  <path d="M10 36h23M22 23v26" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+  <path d="M95 87c8-10 18-10 26 0" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.72"/>
+  <g font-family="'PingFang TC', 'Noto Sans TC', Arial, sans-serif" text-anchor="middle">
+    <text x="50%" y="47%" fill="#2d2730" font-size="18" font-weight="900">XNZ</text>
+    <text x="50%" y="59%" fill="#2d2730" opacity="0.82" font-size="12" font-weight="700">Logo</text>
+  </g>
+</svg>
