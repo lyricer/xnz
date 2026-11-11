@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@10.34.6",
   "scripts": {
     "generate:placeholders": "node ./scripts/ensure-default-images.mjs",
     "predev": "node ./scripts/ensure-default-images.mjs",
@@ -14,7 +14,7 @@
     "preview": "astro preview --host 127.0.0.1 --port 4328"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.2",
-    "astro": "6.3.1"
+    "@astrojs/sitemap": "^3.7.4",
+    "astro": "7.4.10"
   }
 }
