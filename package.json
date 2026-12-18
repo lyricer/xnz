@@ -14,7 +14,7 @@
     "preview": "astro preview --host 127.0.0.1 --port 4328"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "7.4.10"
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "7.5.2"
   }
 }
